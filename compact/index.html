@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Compact two-page curriculum vitae — Andres Villa Torres, product and software engineering, Zürich.">
+<meta name="robots" content="index, follow">
+<title>Andres Villa Torres — CV (Compact)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Andres Villa Torres",
+  "jobTitle": "Co-Founder & CTO",
+  "email": "andresvillatorres@gmail.com",
+  "telephone": "+41-78-975-05-13",
+  "url": "https://wooven.dev",
+  "sameAs": [
+    "https://linkedin.com/in/andresvillatorres",
+    "https://github.com/ndr3svt",
+    "https://sooft.studio"
+  ],
+  "address": { "@type": "PostalAddress", "addressLocality": "Zürich", "postalCode": "8005", "addressCountry": "CH" }
+}
+</script>
+<style>
+  :root {
+    --accent: #ff3366;
+    --black: #0a0a0a;
+    --dark: #1a1a1a;
+    --mid: #444444;
+    --muted: #888888;
+    --bg: #f5f4f0;
+    --paper: #ffffff;
+    --font-sans: 'Space Grotesk', sans-serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--black);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  main.page { display: block; max-width: min(720px, 100%); margin: 0 auto; background: var(--paper); border: 1.5px solid var(--black); padding: clamp(16px, 3vw, 28px); }
+  .print-bar {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--black);
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 10px;
+    padding: 10px max(14px, env(safe-area-inset-right)) 10px max(14px, env(safe-area-inset-left));
+    padding-top: max(10px, env(safe-area-inset-top));
+  }
+  .print-bar-left { min-width: 0; flex: 1 1 180px; }
+  .print-meta { font-family: var(--font-mono); font-size: 9px; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; word-break: break-all; }
+  .print-hint { font-family: var(--font-mono); font-size: 8px; color: #666; margin-top: 3px; line-height: 1.35; }
+  .btn-print {
+    font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    background: var(--accent); color: #fff; border: none; padding: 10px 16px; cursor: pointer;
+    -webkit-tap-highlight-color: transparent; touch-action: manipulation; white-space: nowrap;
+  }
+  header.top { border-bottom: 2px solid var(--accent); padding-bottom: 12px; margin-bottom: 12px; }
+  h1.name { font-family: var(--font-mono); font-size: clamp(18px, 4.5vw, 24px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+  h1.name span { color: var(--accent); }
+  .tagline { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-family: var(--font-mono); font-size: 10px; color: var(--mid); overflow-wrap: anywhere; }
+  .meta-row a { color: var(--mid); text-decoration: none; }
+  .meta-row a:hover { color: var(--accent); }
+  .sep { color: var(--accent); }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+  .tag { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 6px; border: 1px solid var(--black); }
+  .tag.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .blurb { font-size: 12.5px; color: var(--dark); line-height: 1.5; margin: 12px 0 14px; padding-left: 12px; border-left: 3px solid var(--accent); }
+  h2.sec {
+    font-family: var(--font-mono); font-size: 8px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
+    margin: 12px 0 6px; display: flex; align-items: center; gap: 8px;
+  }
+  h2.sec::after { content: ''; flex: 1; height: 1px; background: #e0ddd8; }
+  .cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+  @media (max-width: 560px) { .cols-2 { grid-template-columns: 1fr; } }
+  ul.tight { list-style: none; display: flex; flex-direction: column; gap: 3px; }
+  ul.tight li { font-size: 11.5px; color: var(--dark); line-height: 1.35; padding-left: 10px; position: relative; }
+  ul.tight li::before { content: '//'; position: absolute; left: 0; font-family: var(--font-mono); font-size: 8px; color: var(--accent); }
+  .job { margin-bottom: 10px; page-break-inside: avoid; break-inside: avoid; }
+  .job-h { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; align-items: baseline; }
+  .job-title { font-size: 12px; font-weight: 700; }
+  .job-co { font-size: 11px; color: var(--accent); font-weight: 600; }
+  .job-co span { color: var(--muted); font-weight: 400; }
+  .job-when { font-family: var(--font-mono); font-size: 9px; color: var(--muted); white-space: nowrap; }
+  .job-note { font-size: 11px; color: var(--mid); margin: 3px 0 4px; line-height: 1.35; }
+  ul.bul { list-style: none; margin-top: 2px; }
+  ul.bul li { font-size: 10.5px; color: var(--dark); line-height: 1.35; padding-left: 10px; position: relative; margin-bottom: 2px; }
+  ul.bul li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 8px; top: 1px; }
+  .prior { font-size: 10.5px; color: var(--dark); line-height: 1.4; }
+  .prior strong { font-size: 10px; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--black); }
+  .skill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; font-size: 10.5px; color: var(--mid); line-height: 1.35; }
+  @media (max-width: 560px) { .skill-grid { grid-template-columns: 1fr; } }
+  .skill-grid b { display: block; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--black); margin-bottom: 2px; border-bottom: 1px solid var(--black); padding-bottom: 2px; }
+  .edu { font-size: 10.5px; line-height: 1.35; color: var(--dark); }
+  .edu div { margin-bottom: 3px; }
+  .muted { color: var(--muted); font-family: var(--font-mono); font-size: 9px; }
+  .footer { margin-top: 12px; padding-top: 10px; border-top: 1.5px solid var(--black); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: var(--font-mono); font-size: 9px; color: var(--muted); }
+  @media (max-width: 640px) {
+    .print-bar { flex-direction: column; align-items: stretch; }
+    .btn-print { width: 100%; text-align: center; padding: 12px; }
+    .job-when { white-space: normal; }
+  }
+  @media print {
+    .print-bar { display: none !important; }
+    body { background: #fff !important; font-size: 9pt !important; line-height: 1.28 !important; }
+    main.page { border: none !important; max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+    .blurb { font-size: 9.2pt !important; margin: 8px 0 10px !important; padding-left: 10px !important; }
+    h1.name { font-size: 17pt !important; }
+    .tagline { font-size: 8pt !important; }
+    .meta-row { font-size: 8.2pt !important; margin-top: 6px !important; }
+    .tags { margin-top: 6px !important; }
+    h2.sec { margin: 8px 0 4px !important; font-size: 7pt !important; }
+    .job { margin-bottom: 7px !important; page-break-inside: avoid; }
+    .job-title { font-size: 10pt !important; }
+    .job-co { font-size: 9pt !important; }
+    .job-when { font-size: 8pt !important; }
+    .job-note, ul.bul li, ul.tight li { font-size: 8.6pt !important; }
+    .cols-2 { gap: 6px 12px !important; }
+    .skill-grid { font-size: 8.4pt !important; grid-template-columns: 1fr 1fr !important; gap: 4px 10px !important; }
+    .skill-grid b { font-size: 7pt !important; }
+    .edu { font-size: 8.5pt !important; }
+    .prior { font-size: 8.5pt !important; }
+    .footer { font-size: 8pt !important; margin-top: 8px !important; padding-top: 6px !important; }
+    a { color: inherit !important; text-decoration: none !important; }
+    .tag.on { background: var(--accent) !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .blurb { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+  @page { size: A4; margin: 6mm; }
+</style>
+</head>
+<body>
+
+<div class="print-bar" role="region" aria-label="Export">
+  <div class="print-bar-left">
+    <div class="print-meta">ANDRES_VILLA_TORRES_CV_COMPACT_2026.PDF · target 2 pages A4</div>
+    <div class="print-hint">Print → Save as PDF. If you see a third page, switch margins to “Default” or “Minimum” in the print dialog.</div>
+  </div>
+  <button type="button" class="btn-print" id="cv-download-pdf" aria-label="Open print dialog to save as PDF">Download PDF</button>
+</div>
+
+<main class="page" id="cv">
+  <header class="top">
+    <h1 class="name">Andres<span>.</span>Villa<span>_</span>Torres</h1>
+    <p class="tagline">Product &amp; software engineering · design · data / ML · HCI</p>
+    <address class="meta-row" style="font-style: normal;">
+      <span>Zürich 8005, CH</span><span class="sep" aria-hidden="true">·</span>
+      <a href="mailto:andresvillatorres@gmail.com">andresvillatorres@gmail.com</a><span class="sep" aria-hidden="true">·</span>
+      <a href="tel:+41789750513">+41 78 975 05 13</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://wooven.dev" target="_blank" rel="noopener noreferrer">wooven.dev</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://linkedin.com/in/andresvillatorres" target="_blank" rel="noopener noreferrer">LinkedIn</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://github.com/ndr3svt" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </address>
+    <div class="tags">
+      <span class="tag on">Open to work</span><span class="tag">Swiss C-Permit</span><span class="tag">15+ yrs</span>
+    </div>
+  </header>
+
+  <p class="blurb">
+    <strong>15+ years</strong> shipping products and platforms (CH / MX / intl.): full stack through to ML and HCI research. Led CTO-level transformations, funding-related technical strategy, and award-winning SaaS. Comfortable owning architecture, delivery, and stakeholder narrative end to end.
+  </p>
+
+  <div class="cols-2">
+    <section aria-labelledby="s-focus">
+      <h2 class="sec" id="s-focus">Focus</h2>
+      <ul class="tight">
+        <li>TypeScript / Rust / Python stacks; APIs, data, and deployment</li>
+        <li>Team leadership, roadmaps, CI/CD, and vendor / GDPR posture</li>
+        <li>ML productisation: recommenders, NLP / LLMs, RAG, analytics</li>
+        <li>HCI / UX research and complex product discovery</li>
+      </ul>
+    </section>
+    <section aria-labelledby="s-proof">
+      <h2 class="sec" id="s-proof">Proof points</h2>
+      <ul class="tight">
+        <li>Plural &amp; Agree: Best of Swiss Web recognition</li>
+        <li>Evulpo: CHF 8.5M funding context; 100k+ DAU scale-up</li>
+        <li>Release cadence: 12 weeks → 2 weeks (CI/CD transformation)</li>
+        <li>Publications &amp; talks: ACM / IEEE; TEI / ISMAR</li>
+      </ul>
+    </section>
+  </div>
+
+  <section aria-labelledby="s-work">
+    <h2 class="sec" id="s-work">Selected roles</h2>
+
+    <article class="job">
+      <div class="job-h">
+        <div><span class="job-title">Co-Founder &amp; CTO</span> — <span class="job-co">Wooven <span>· Zürich</span></span></div>
+        <span class="job-when">Apr 2026–</span>
+      </div>
+      <p class="job-note">Sovereign deploy platform (BYOS, EU-friendly infra, agent-oriented pipelines).</p>
+      <ul class="bul">
+        <li>Rust-core provisioning, Next.js console, mesh-style scaling story</li>
+        <li>Product + infra + GTM for Swiss startups / regulated contexts</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-h">
+        <div><span class="job-title">Lead Software Engineer (acting CTO)</span> — <span class="job-co">Plural AG <span>· Zürich</span></span></div>
+        <span class="job-when">Apr 2025–</span>
+      </div>
+      <p class="job-note">Democracy / deliberation SaaS — MVP → scalable platform.</p>
+      <ul class="bul">
+        <li>Next.js, React Native, Bun, PostgreSQL; analytics &amp; decision logic</li>
+        <li>GDPR-aligned data model; AI / moderation / translation direction</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-h">
+        <div><span class="job-title">Co-founder, tech lead</span> — <span class="job-co">Sooft Studio <span>· Zürich</span></span></div>
+        <span class="job-when">2015–</span>
+      </div>
+      <p class="job-note">Studio: public-space tech, web, data, robotics, immersive installations.</p>
+    </article>
+
+    <article class="job">
+      <div class="job-h">
+        <div><span class="job-title">Tech lead / fractional CTO</span> — <span class="job-co">Agree AG <span>· Zürich</span></span></div>
+        <span class="job-when">Sep 2023–</span>
+      </div>
+      <p class="job-note">Construction decision SaaS — SvelteKit, Supabase, PostgreSQL, media workflows.</p>
+    </article>
+
+    <article class="job">
+      <div class="job-h">
+        <div><span class="job-title">CTO</span> — <span class="job-co">Evulpo AG <span>· Zürich</span></span></div>
+        <span class="job-when">May 2021 – Jul 2023</span>
+      </div>
+      <p class="job-note">Edu-tech scale-up: rebrand, refactor, ML, multi-country ops.</p>
+      <ul class="bul">
+        <li>6 countries; proprietary recommender (Python / Flask / Next); team 2 → 12</li>
+        <li>Cloud-native infra; VR/AR learning; Mixpanel / GA</li>
+      </ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="s-earlier">
+    <h2 class="sec" id="s-earlier">Earlier (high level)</h2>
+    <p class="prior"><strong>2019–21</strong> Research associate &amp; lecturer — MyoSwiss + ZHdK (exoskeleton UX; teaching data literacy / embodied interaction). <strong>2017–19</strong> Fellow — Collegium Helveticum (ETH/ZHdK/UZH): publication on Swiss digital infrastructure; EMF sensing prototype. <strong>2012–15</strong> Research associate — Ability + ZHdK (gait rehab robotics, sensors, CTI proposals). <strong>2008–10</strong> Industrial designer — Esrawe Studio, Mexico City (furniture / interiors).</p>
+  </section>
+
+  <section aria-labelledby="s-skills">
+    <h2 class="sec" id="s-skills">Skills (dense)</h2>
+    <div class="skill-grid">
+      <div><b>Build</b>TypeScript, JavaScript, Rust, Python, PHP, Kotlin, C++ · React, Next.js, SvelteKit, Laravel, Flutter, Swift, Tailwind</div>
+      <div><b>Data / ops</b>PostgreSQL, MySQL, Supabase, Redis, Drizzle · Docker, NGINX, Node, WebSockets, REST · GitHub/GitLab CI, Jenkins</div>
+      <div><b>ML / AI</b>PyTorch, TensorFlow, sklearn, OpenCV · OpenAI API, RAG, NLP · Spark, Databricks, Metabase, Mixpanel</div>
+      <div><b>Design / XR</b>Figma, Adobe/Affinity · Three.js, WebGL, Unity, Blender · VR/AR · Arduino, RPi, ESP32, Linux</div>
+    </div>
+  </section>
+
+  <div class="cols-2">
+    <section aria-labelledby="s-edu">
+      <h2 class="sec" id="s-edu">Education</h2>
+      <div class="edu">
+        <div>PhD Digital Anthropology (paused) — Univ. of Bern GSAH <span class="muted">2019–22</span></div>
+        <div>MA Digital &amp; Social Anthropology — Univ. of Bern <span class="muted">2017–19</span></div>
+        <div>MA Contemporary Arts Practice — BFH HKB <span class="muted">2015–17</span></div>
+        <div>MA HCI Design — ZHdK <span class="muted">2011–12</span></div>
+        <div>BSc Industrial Design — UAM Xochimilco <span class="muted">2004–08</span></div>
+      </div>
+    </section>
+    <section aria-labelledby="s-extra">
+      <h2 class="sec" id="s-extra">Certs &amp; awards</h2>
+      <div class="edu">
+        <div><b style="font-family:var(--font-mono);font-size:8px;">Certs</b> MIT applied data science (2025); UW / Coursera ML (2024); UC Davis Spark SQL &amp; experimentation (2024); Cassie Kozyrkov decision intelligence (2023).</div>
+        <div style="margin-top:6px;"><b style="font-family:var(--font-mono);font-size:8px;">Best of Swiss Web</b> Plural — gold + bronze + master 3rd (2026). Evulpo — gold (2024), silver (2022). Agree — bronze (2024).</div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <span>ES native · EN bilingual · DE professional</span>
+    <span>Mexican · C-Permit · Zürich</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var btn = document.getElementById('cv-download-pdf');
+  if (!btn) return;
+  function go() {
+    if (typeof window.print !== 'function') {
+      window.alert('Printing is not supported here. Use Chrome, Edge, or Safari.');
+      return;
+    }
+    window.print();
+  }
+  btn.addEventListener('click', function () {
+    (window.requestAnimationFrame || function (fn) { setTimeout(fn, 0); })(go);
+  });
+})();
+</script>
+</body>
+</html>
